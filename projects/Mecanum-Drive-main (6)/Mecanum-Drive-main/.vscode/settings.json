@@ -1,0 +1,4 @@
+{
+    "arduino-cli-wrapper.path": "arduino-cli",
+    "C_Cpp.default.compileCommands": ".vscode/compile_commands.json"
+}
